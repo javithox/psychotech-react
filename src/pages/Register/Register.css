@@ -1,0 +1,46 @@
+/* Register.css - Styles for the Register page */
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.main-header {
+    background-color: #1e90ff;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    height: 150px;
+    width: 150px;
+}
+
+.titulo-pagina {
+    color: #39FF14;
+    margin: 20px 0;
+}
+
+.contenedor-iniciar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-control {
+    margin-bottom: 15px;
+}
+
+.btn-btn-primary {
+    background-color: #1e90ff;
+    color: white;
+}
+
+.text-center {
+    margin-top: 10px;
+}
